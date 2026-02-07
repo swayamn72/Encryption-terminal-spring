@@ -1,0 +1,42 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+/.idea/
+*.iml
+*.ipr
+*.iws
+/.classpath
+/.project
+/.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+/build/
+
+# Misc
+*.swp
+*.swo
+
+# Java
+*.class
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Others
+*.bak
+*.tmp
+
+# Ignore local test files
+/test-output/
